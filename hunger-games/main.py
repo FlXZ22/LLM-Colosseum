@@ -12,7 +12,7 @@ parser = argparse.ArgumentParser()
 parser.add_argument("-s", "--seed", type=int, help="put in the seed you want the game to run.")
 parser.add_argument("-m", "--mode", type=int, default=0, nargs=2, help="1: llm, 0: random")
 parser.add_argument("-p", "--personality", type=int, choices=[1, 2, 3], nargs=2)
-parser.add_argument("-o", "-output", default="runs/game_data.jsonl")
+parser.add_argument("-o", "--output", default="runs/game_data.jsonl")
 args = parser.parse_args()
 
 if args.seed != 0 and not args.seed:
